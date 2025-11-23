@@ -1,0 +1,18 @@
+{
+  "0": {
+    "label": "High & Consistent Performers",
+    "description": "Students with stable weekly engagement and strong LMS activity. They log in regularly, complete tasks on time, and maintain steady learning patterns.\n"
+  },
+  "1": {
+    "label": "Late Surge / Catch-Up Students",
+    "description": "Students who start with low activity but increase engagement later in the semester. They often cram close to deadlines or exam periods.\n"
+  },
+  "2": {
+    "label": "Gradual Decline / Disengaging Students",
+    "description": "Students who begin active but reduce their engagement each week. This pattern usually indicates loss of motivation or external pressures.\n"
+  },
+  "3": {
+    "label": "Minimal Engagement / High-Risk Students",
+    "description": "Students with very low LMS activity and long inactivity gaps. Highest risk for dropout or failing if not supported early.\n"
+  }
+}
